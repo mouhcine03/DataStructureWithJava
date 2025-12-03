@@ -2,6 +2,7 @@ package com.mouhcine;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Stack;
 
 public class TheLists {
     public static void main(String[] args) {
@@ -10,7 +11,7 @@ public class TheLists {
         -An ordered collection
         -Allow duplicate
         -Not fixed in size like arrays
-        -it has multuple different implementation like : ArrayList , Stack , vector ...
+        -it has multiple different implementation like : ArrayList , Stack , vector ...
          */
 
         //1-ArraysList
@@ -37,6 +38,7 @@ public class TheLists {
         /*
          There is a bunch of predefined methode that we can use to better manipulate arrayList like : size , is empty , get first ....
          */
+
 
 
 
